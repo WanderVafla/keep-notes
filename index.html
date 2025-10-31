@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do-to maneger</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="zone_with_text">
+            <div class="text_task", id="title_text_line", contenteditable="true", spellcheck="true", tabindex="0">Title</div>
+            <div class="text_task", id="text_box", contenteditable="true", spellcheck="true", tabindex="0"></div>
+    </div>
+    <button id="add_task">add</button>
+    <div>
+        <li id="task_list"></li>
+    </div>
+
+    
+    <template id="card_task_item">
+        <div id="border_task_item">
+            <div class="text_item", id="title_task_item"></div>
+            <div class="text_item", id="text_task_item"></div>
+        </div>
+    </template>
+
+    
+    <div class="modal", id="modal">
+        <div class="text_task", id="title", contenteditable="true", spellcheck="true", tabindex="0"></div>
+        <div class="text_task", id="body_text", contenteditable="true", spellcheck="true", tabindex="0"></div>
+    </div>
+   
+</body>
+</html>
